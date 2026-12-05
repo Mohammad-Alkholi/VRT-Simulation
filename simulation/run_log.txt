@@ -1,0 +1,123 @@
+[PASS] size=small  scenario=delete_one     mode=proposed run=1 recovery=0.074s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_one     mode=proposed run=2 recovery=0.078s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_one     mode=proposed run=3 recovery=0.078s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_one     mode=proposed run=4 recovery=0.073s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_one     mode=proposed run=5 recovery=0.074s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_one     mode=baseline run=1 recovery=0.046s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_one     mode=baseline run=2 recovery=0.046s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_one     mode=baseline run=3 recovery=0.045s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_one     mode=baseline run=4 recovery=0.046s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_one     mode=baseline run=5 recovery=0.046s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=corrupt_one    mode=proposed run=1 recovery=0.073s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=corrupt_one    mode=proposed run=2 recovery=0.053s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=corrupt_one    mode=proposed run=3 recovery=0.074s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=corrupt_one    mode=proposed run=4 recovery=0.074s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=corrupt_one    mode=proposed run=5 recovery=0.073s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=corrupt_one    mode=baseline run=1 recovery=0.045s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=corrupt_one    mode=baseline run=2 recovery=0.046s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=corrupt_one    mode=baseline run=3 recovery=0.046s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=corrupt_one    mode=baseline run=4 recovery=0.045s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=corrupt_one    mode=baseline run=5 recovery=0.046s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=delete_many    mode=proposed run=1 recovery=0.079s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_many    mode=proposed run=2 recovery=0.078s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_many    mode=proposed run=3 recovery=0.080s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_many    mode=proposed run=4 recovery=0.075s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_many    mode=proposed run=5 recovery=0.072s actual=INTACT | all files match the manifest
+[PASS] size=small  scenario=delete_many    mode=baseline run=1 recovery=0.047s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_many    mode=baseline run=2 recovery=0.047s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_many    mode=baseline run=3 recovery=0.047s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_many    mode=baseline run=4 recovery=0.049s actual=INTACT | rsync exit code 0
+[PASS] size=small  scenario=delete_many    mode=baseline run=5 recovery=0.052s actual=INTACT | rsync exit code 0
+[FAIL] size=small  scenario=backup_corrupt mode=proposed run=1 recovery=0.073s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=small  scenario=backup_corrupt mode=proposed run=2 recovery=0.073s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=small  scenario=backup_corrupt mode=proposed run=3 recovery=0.074s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=small  scenario=backup_corrupt mode=proposed run=4 recovery=0.074s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=small  scenario=backup_corrupt mode=proposed run=5 recovery=0.085s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[PASS] size=small  scenario=backup_corrupt mode=baseline run=1 recovery=0.049s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=backup_corrupt mode=baseline run=2 recovery=0.046s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=backup_corrupt mode=baseline run=3 recovery=0.082s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=backup_corrupt mode=baseline run=4 recovery=0.046s actual=DAMAGED | rsync exit code 0
+[PASS] size=small  scenario=backup_corrupt mode=baseline run=5 recovery=0.056s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=delete_one     mode=proposed run=1 recovery=0.347s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_one     mode=proposed run=2 recovery=0.311s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_one     mode=proposed run=3 recovery=0.301s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_one     mode=proposed run=4 recovery=0.314s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_one     mode=proposed run=5 recovery=0.327s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_one     mode=baseline run=1 recovery=0.049s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_one     mode=baseline run=2 recovery=0.051s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_one     mode=baseline run=3 recovery=0.050s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_one     mode=baseline run=4 recovery=0.049s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_one     mode=baseline run=5 recovery=0.050s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=corrupt_one    mode=proposed run=1 recovery=0.330s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=corrupt_one    mode=proposed run=2 recovery=0.311s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=corrupt_one    mode=proposed run=3 recovery=0.313s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=corrupt_one    mode=proposed run=4 recovery=0.305s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=corrupt_one    mode=proposed run=5 recovery=0.299s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=corrupt_one    mode=baseline run=1 recovery=0.048s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=corrupt_one    mode=baseline run=2 recovery=0.048s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=corrupt_one    mode=baseline run=3 recovery=0.051s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=corrupt_one    mode=baseline run=4 recovery=0.047s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=corrupt_one    mode=baseline run=5 recovery=0.048s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=delete_many    mode=proposed run=1 recovery=0.361s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_many    mode=proposed run=2 recovery=0.376s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_many    mode=proposed run=3 recovery=0.353s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_many    mode=proposed run=4 recovery=0.361s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_many    mode=proposed run=5 recovery=0.373s actual=INTACT | all files match the manifest
+[PASS] size=medium scenario=delete_many    mode=baseline run=1 recovery=0.089s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_many    mode=baseline run=2 recovery=0.093s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_many    mode=baseline run=3 recovery=0.092s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_many    mode=baseline run=4 recovery=0.103s actual=INTACT | rsync exit code 0
+[PASS] size=medium scenario=delete_many    mode=baseline run=5 recovery=0.096s actual=INTACT | rsync exit code 0
+[FAIL] size=medium scenario=backup_corrupt mode=proposed run=1 recovery=0.303s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=medium scenario=backup_corrupt mode=proposed run=2 recovery=0.331s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=medium scenario=backup_corrupt mode=proposed run=3 recovery=0.329s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=medium scenario=backup_corrupt mode=proposed run=4 recovery=0.339s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=medium scenario=backup_corrupt mode=proposed run=5 recovery=0.318s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[PASS] size=medium scenario=backup_corrupt mode=baseline run=1 recovery=0.052s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=backup_corrupt mode=baseline run=2 recovery=0.051s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=backup_corrupt mode=baseline run=3 recovery=0.050s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=backup_corrupt mode=baseline run=4 recovery=0.050s actual=DAMAGED | rsync exit code 0
+[PASS] size=medium scenario=backup_corrupt mode=baseline run=5 recovery=0.050s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=delete_one     mode=proposed run=1 recovery=2.505s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_one     mode=proposed run=2 recovery=2.448s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_one     mode=proposed run=3 recovery=2.757s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_one     mode=proposed run=4 recovery=2.709s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_one     mode=proposed run=5 recovery=2.808s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_one     mode=baseline run=1 recovery=0.047s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_one     mode=baseline run=2 recovery=0.048s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_one     mode=baseline run=3 recovery=0.064s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_one     mode=baseline run=4 recovery=0.062s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_one     mode=baseline run=5 recovery=0.067s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=corrupt_one    mode=proposed run=1 recovery=2.874s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=corrupt_one    mode=proposed run=2 recovery=3.212s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=corrupt_one    mode=proposed run=3 recovery=2.597s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=corrupt_one    mode=proposed run=4 recovery=2.564s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=corrupt_one    mode=proposed run=5 recovery=2.701s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=corrupt_one    mode=baseline run=1 recovery=0.065s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=corrupt_one    mode=baseline run=2 recovery=0.061s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=corrupt_one    mode=baseline run=3 recovery=0.039s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=corrupt_one    mode=baseline run=4 recovery=0.062s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=corrupt_one    mode=baseline run=5 recovery=0.063s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=delete_many    mode=proposed run=1 recovery=2.712s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_many    mode=proposed run=2 recovery=2.730s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_many    mode=proposed run=3 recovery=2.819s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_many    mode=proposed run=4 recovery=2.785s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_many    mode=proposed run=5 recovery=2.711s actual=INTACT | all files match the manifest
+[PASS] size=large  scenario=delete_many    mode=baseline run=1 recovery=0.266s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_many    mode=baseline run=2 recovery=0.285s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_many    mode=baseline run=3 recovery=0.208s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_many    mode=baseline run=4 recovery=0.224s actual=INTACT | rsync exit code 0
+[PASS] size=large  scenario=delete_many    mode=baseline run=5 recovery=0.245s actual=INTACT | rsync exit code 0
+[FAIL] size=large  scenario=backup_corrupt mode=proposed run=1 recovery=2.512s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=large  scenario=backup_corrupt mode=proposed run=2 recovery=3.018s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=large  scenario=backup_corrupt mode=proposed run=3 recovery=2.852s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=large  scenario=backup_corrupt mode=proposed run=4 recovery=2.611s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[FAIL] size=large  scenario=backup_corrupt mode=proposed run=5 recovery=2.585s actual=DAMAGED | 1 backup file(s) failed verification; 1 missing and 0 changed after restore
+[PASS] size=large  scenario=backup_corrupt mode=baseline run=1 recovery=0.067s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=backup_corrupt mode=baseline run=2 recovery=0.066s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=backup_corrupt mode=baseline run=3 recovery=0.064s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=backup_corrupt mode=baseline run=4 recovery=0.066s actual=DAMAGED | rsync exit code 0
+[PASS] size=large  scenario=backup_corrupt mode=baseline run=5 recovery=0.063s actual=DAMAGED | rsync exit code 0
+
+Saved 120 runs to results.csv
+EXIT 0
